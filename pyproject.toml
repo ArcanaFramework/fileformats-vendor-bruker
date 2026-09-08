@@ -11,11 +11,11 @@ dependencies = ["fileformats >= 0.17"]
 license = { file = "LICENSE" }
 authors = [
     { name = "Aswin Narayanan", email = "a.narayanan@uq.edu.au" },
-    { name = "Thomas G. Close", email = "tom.g.close@gmail.com" }
+    { name = "Thomas G. Close", email = "tom.g.close@gmail.com" },
 ]
-maintainers = [ 
+maintainers = [
     { name = "Aswin Narayanan", email = "a.narayanan@uq.edu.au" },
-    { name = "Thomas G. Close", email = "tom.g.close@gmail.com" }
+    { name = "Thomas G. Close", email = "tom.g.close@gmail.com" },
 ]
 keywords = ["file formats", "data"]
 classifiers = [
@@ -71,7 +71,6 @@ select = "C,E,F,W,B,B950"
 extend-ignore = ['E203', 'E501', 'E129']
 
 [tool.mypy]
-python_version = "3.11"
 ignore_missing_imports = true
 strict = true
 namespace_packages = true
